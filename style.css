@@ -1,0 +1,47 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap");
+
+body {
+  background-color: grey;
+  text-align: center;
+  font-family: "montserrat", sans-serif;
+}
+h1 {
+  font-size: 5rem;
+  font-family: "ubuntu", sans-serif;
+  padding-top: 2%;
+}
+h3 {
+  padding: 2%;
+}
+.row {
+  padding-top: 2%;
+}
+.leftDice {
+  padding-left: 20%;
+}
+.rightDice {
+  padding-right: 20%;
+}
+.player1 {
+  font-size: 2rem;
+  font-weight: bold;
+  font-family: ubuntu, sans-serif;
+}
+.player2 {
+  font-size: 2rem;
+  font-weight: bold;
+  font-family: ubuntu, sans-serif;
+}
+.footer {
+  font-size: 1 rem;
+  padding-top: 3%;
+  font-family: "montserrat", sans-serif;
+}
+.image1 {
+  height: 300px;
+  width: 300px;
+}
+.image2 {
+  height: 300px;
+  width: 300px;
+}
